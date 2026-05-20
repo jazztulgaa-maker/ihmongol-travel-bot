@@ -45,7 +45,7 @@ def get_collection():
 
 @st.cache_resource
 def load_gemini():
-    return genai.Client(api_key="AIza...")
+    return genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))")
 
 st.set_page_config(page_title="Их Монгол Travel", page_icon="✈️", layout="centered")
 
